@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Las 3 R del cuidado ambiental</h2>
+
+<div class="row text-center">
+  <div class="col-md-4">
+    <h4>Reducir</h4>
+    <p>Consumir solo lo necesario y evitar el desperdicio.</p>
+    <span class="badge bg-success">Ejemplo: usar bolsas reutilizables</span>
+  </div>
+  <div class="col-md-4">
+    <h4>Reutilizar</h4>
+    <p>Dar una segunda vida a los objetos antes de desecharlos.</p>
+    <span class="badge bg-info">Ejemplo: reutilizar botellas de vidrio</span>
+  </div>
+  <div class="col-md-4">
+    <h4>Reciclar</h4>
+    <p>Transformar residuos en nuevos productos.</p>
+    <span class="badge bg-warning">Ejemplo: separar papel, plástico y metal</span>
+  </div>
+</div>
+
+<img src="{{ url_for('static', filename='img/reciclaje.png') }}" class="img-fluid rounded mt-3 shadow">
+
+<hr class="my-5">
+
+<div class="accordion" id="tipsReciclaje">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+        Consejos para Reducir
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show">
+      <div class="accordion-body">
+        Compra productos locales y evita empaques innecesarios.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+        Consejos para Reutilizar
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        Dona ropa y objetos que ya no uses en lugar de tirarlos.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+        Consejos para Reciclar
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        Separa tus residuos y llévalos a centros de reciclaje autorizados.
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

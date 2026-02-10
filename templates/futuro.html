@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>El planeta que dejaremos a nuestros hijos</h2>
+<img src="{{ url_for('static', filename='img/futuro.png') }}" class="img-fluid rounded mb-3">
+
+<p>
+Las decisiones que tomamos hoy impactarán directamente
+la calidad de vida de las próximas generaciones.
+</p>
+
+<div class="row mt-4">
+  <div class="col-md-6">
+    <h4>Riesgos si no actuamos</h4>
+    <ul>
+      <li>🌡️ Aumento de temperaturas extremas</li>
+      <li>🌊 Escasez de agua potable</li>
+      <li>🐾 Pérdida de especies animales y vegetales</li>
+    </ul>
+  </div>
+  <div class="col-md-6">
+    <h4>Beneficios de cuidar el planeta</h4>
+    <ul>
+      <li>🌳 Ecosistemas saludables</li>
+      <li>💧 Agua limpia y abundante</li>
+      <li>🌍 Un mundo sostenible para todos</li>
+    </ul>
+  </div>
+</div>
+
+<div class="alert alert-warning mt-4">
+  <strong>Reflexión:</strong> ¿Qué legado quieres dejar a las futuras generaciones?
+</div>
+{% endblock %}

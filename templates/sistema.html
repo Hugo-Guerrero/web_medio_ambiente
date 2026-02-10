@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Sistema de Gestión Ambiental</h2>
+<img src="{{ url_for('static', filename='img/sistema.png') }}" class="img-fluid rounded mb-3">
+
+<p>
+Un Sistema de Gestión Ambiental (SGA) es un conjunto de políticas,
+procedimientos y prácticas que permiten a las organizaciones reducir
+su impacto ambiental y cumplir con normativas ecológicas.
+</p>
+
+<div class="row mt-4">
+  <div class="col-md-4">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title">ISO 14001</h5>
+        <p class="card-text">Norma internacional que guía a las empresas en la gestión ambiental.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title">Políticas verdes</h5>
+        <p class="card-text">Uso eficiente de energía, reducción de residuos y reciclaje interno.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title">Responsabilidad social</h5>
+        <p class="card-text">Compromiso con la comunidad y el entorno natural.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
